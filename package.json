@@ -1,0 +1,43 @@
+{
+  "name": "happy-paisa-ecosystem",
+  "version": "1.0.0",
+  "description": "Happy Paisa (HP) - A comprehensive crypto ecosystem with Layer 2 support and token deployment system",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network testnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network mainnet",
+    "verify": "hardhat verify",
+    "coverage": "hardhat coverage",
+    "gas-report": "REPORT_GAS=true hardhat test",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "erc20",
+    "layer2",
+    "defi",
+    "crypto",
+    "token",
+    "ecosystem",
+    "happy-paisa"
+  ],
+  "author": "Happy Paisa Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.5"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "web3": "^4.2.0"
+  }
+}
